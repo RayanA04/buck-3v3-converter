@@ -1,0 +1,18 @@
+(kicad_sch
+	(version 20230121)
+	(generator "eeschema")
+	(uuid "418a8b1a-d5d2-44f9-95dc-d812b177ad7c")
+	(paper "A4")
+	(title_block
+		(title "3.3V Buck Converter")
+		(date "2026-12-20")
+		(rev "1.0")
+		(company "Rayan")
+	)
+	(lib_symbols)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+)
