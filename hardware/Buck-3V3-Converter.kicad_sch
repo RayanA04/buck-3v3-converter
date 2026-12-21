@@ -1998,6 +1998,12 @@
 		)
 	)
 	(junction
+		(at 107.95 39.37)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b57fa2af-5ac0-4cf4-b348-8bb74db7234f")
+	)
+	(junction
 		(at 91.44 44.45)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2231,7 +2237,7 @@
 	)
 	(wire
 		(pts
-			(xy 107.95 36.83) (xy 107.95 49.53)
+			(xy 107.95 36.83) (xy 107.95 39.37)
 		)
 		(stroke
 			(width 0)
@@ -2278,6 +2284,16 @@
 			(type default)
 		)
 		(uuid "b2d9ee98-93c5-42cf-a8c3-dd6b86c4dfee")
+	)
+	(wire
+		(pts
+			(xy 107.95 39.37) (xy 107.95 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b86a52dc-ea45-4fc8-a301-b9b6a17bbbb3")
 	)
 	(wire
 		(pts
@@ -2438,6 +2454,85 @@
 			(justify left bottom)
 		)
 		(uuid "d4826f20-a5c7-4e7c-85cd-4e676ead8004")
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 107.95 39.37 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "0c2ee4a4-557e-4757-9e89-f99738acab06")
+		(property "Reference" "#FLG03"
+			(at 109.855 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 111.76 39.3699 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 107.95 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 107.95 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 107.95 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "cbb940a9-ba01-4753-877c-733d2689a695")
+		)
+		(instances
+			(project "Buck-3V3-Converter"
+				(path "/418a8b1a-d5d2-44f9-95dc-d812b177ad7c"
+					(reference "#FLG03")
+					(unit 1)
+				)
+			)
+		)
 	)
 	(symbol
 		(lib_id "power:PWR_FLAG")
