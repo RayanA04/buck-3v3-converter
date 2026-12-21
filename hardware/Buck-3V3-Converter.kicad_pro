@@ -430,17 +430,13 @@
         "uuid": "418a8b1a-d5d2-44f9-95dc-d812b177ad7c"
       }
     ],
-    "used_designators": "#PWR1-2,C1-6,D1-2,J1-2,L1,R1,U1-2",
+    "used_designators": "#PWR1-16,C1-6,D1-2,J1-2,L1,R1,U1-2",
     "variants": []
   },
   "sheets": [
     [
       "418a8b1a-d5d2-44f9-95dc-d812b177ad7c",
       "Buck-3V3-Converter"
-    ],
-    [
-      "54da4aff-ffb7-4c78-9de1-ed9a28fb5da0",
-      "Untitled Sheet"
     ]
   ],
   "text_variables": {},
