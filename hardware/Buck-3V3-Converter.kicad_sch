@@ -1065,7 +1065,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Regulator_Switching:AP63200WU"
+		(symbol "Regulator_Switching:AP63203WU"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -1081,7 +1081,7 @@
 					)
 				)
 			)
-			(property "Value" "AP63200WU"
+			(property "Value" "AP63203WU"
 				(at 2.54 6.35 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1113,7 +1113,7 @@
 					)
 				)
 			)
-			(property "Description" "2A, 500kHz Buck DC/DC Converter, adjustable output voltage, TSOT-23-6"
+			(property "Description" "2A, 1.1MHz Buck DC/DC Converter, fixed 3.3V output voltage, TSOT-23-6"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1146,7 +1146,7 @@
 					)
 				)
 			)
-			(symbol "AP63200WU_0_1"
+			(symbol "AP63203WU_0_1"
 				(rectangle
 					(start -7.62 5.08)
 					(end 7.62 -5.08)
@@ -1159,7 +1159,7 @@
 					)
 				)
 			)
-			(symbol "AP63200WU_1_1"
+			(symbol "AP63203WU_1_1"
 				(pin input line
 					(at 10.16 -2.54 180)
 					(length 2.54)
@@ -1274,7 +1274,7 @@
 	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_01x03")
-		(at 53.34 21.59 180)
+		(at 88.9 20.32 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1285,7 +1285,7 @@
 		(fields_autoplaced yes)
 		(uuid "2036691b-a205-4290-9ffa-e6b722d9096e")
 		(property "Reference" "J2"
-			(at 53.34 12.7 0)
+			(at 88.9 11.43 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1295,7 +1295,7 @@
 			)
 		)
 		(property "Value" "Conn_01x03"
-			(at 53.34 15.24 0)
+			(at 88.9 13.97 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1304,8 +1304,8 @@
 				)
 			)
 		)
-		(property "Footprint" ""
-			(at 53.34 21.59 0)
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical"
+			(at 88.9 20.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1316,7 +1316,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 53.34 21.59 0)
+			(at 88.9 20.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1327,7 +1327,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 53.34 21.59 0)
+			(at 88.9 20.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1357,7 +1357,7 @@
 	)
 	(symbol
 		(lib_id "Device:L")
-		(at 36.83 53.34 270)
+		(at 36.83 83.82 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1368,7 +1368,7 @@
 		(fields_autoplaced yes)
 		(uuid "211a5304-29d1-46fe-a5c9-285cf6dfde8c")
 		(property "Reference" "L1"
-			(at 36.83 48.26 90)
+			(at 36.83 78.74 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1378,7 +1378,7 @@
 			)
 		)
 		(property "Value" "L"
-			(at 36.83 50.8 90)
+			(at 36.83 81.28 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1387,8 +1387,8 @@
 				)
 			)
 		)
-		(property "Footprint" ""
-			(at 36.83 53.34 0)
+		(property "Footprint" "Inductor_SMD:L_Sunlord_SWPA4030S"
+			(at 36.83 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1399,7 +1399,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 36.83 53.34 0)
+			(at 36.83 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1410,7 +1410,7 @@
 			)
 		)
 		(property "Description" "Inductor"
-			(at 36.83 53.34 0)
+			(at 36.83 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1437,7 +1437,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Screw_Terminal_01x02")
-		(at 35.56 22.86 180)
+		(at 74.93 21.59 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1448,7 +1448,7 @@
 		(fields_autoplaced yes)
 		(uuid "29de6122-3c46-479f-b673-24d2c9dc69bb")
 		(property "Reference" "J1"
-			(at 35.56 13.97 0)
+			(at 74.93 12.7 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1458,7 +1458,7 @@
 			)
 		)
 		(property "Value" "Screw_Terminal_01x02"
-			(at 35.56 16.51 0)
+			(at 74.93 15.24 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1467,8 +1467,8 @@
 				)
 			)
 		)
-		(property "Footprint" ""
-			(at 35.56 22.86 0)
+		(property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal"
+			(at 74.93 21.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1479,7 +1479,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 35.56 22.86 0)
+			(at 74.93 21.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1490,7 +1490,7 @@
 			)
 		)
 		(property "Description" "Generic screw terminal, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 35.56 22.86 0)
+			(at 74.93 21.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1517,7 +1517,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 69.85 34.29 90)
+		(at 52.07 80.01 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1528,7 +1528,7 @@
 		(fields_autoplaced yes)
 		(uuid "3e56543f-b88a-4cf5-bb0a-ba47002792c0")
 		(property "Reference" "R1"
-			(at 69.85 27.94 90)
+			(at 52.07 73.66 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1538,7 +1538,7 @@
 			)
 		)
 		(property "Value" "R"
-			(at 69.85 30.48 90)
+			(at 52.07 76.2 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1547,8 +1547,8 @@
 				)
 			)
 		)
-		(property "Footprint" ""
-			(at 69.85 36.068 90)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 52.07 81.788 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1559,7 +1559,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 69.85 34.29 0)
+			(at 52.07 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1570,7 +1570,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 69.85 34.29 0)
+			(at 52.07 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1596,8 +1596,100 @@
 		)
 	)
 	(symbol
+		(lib_id "Regulator_Switching:AP63203WU")
+		(at 49.53 39.37 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "419fd9d3-043f-4cb2-ad7e-75320249dedf")
+		(property "Reference" "U2"
+			(at 49.53 29.21 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "AP63203WU"
+			(at 49.53 31.75 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:TSOT-23-6"
+			(at 49.53 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.diodes.com/assets/Datasheets/AP63200-AP63201-AP63203-AP63205.pdf"
+			(at 49.53 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "2A, 1.1MHz Buck DC/DC Converter, fixed 3.3V output voltage, TSOT-23-6"
+			(at 49.53 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "5"
+			(uuid "52cf2ba7-a877-4dc6-99ae-8776b8f69118")
+		)
+		(pin "4"
+			(uuid "378345b1-9c29-4e35-a1ee-e429815c9385")
+		)
+		(pin "6"
+			(uuid "617bc711-834b-4667-83d7-ed7e6169626d")
+		)
+		(pin "3"
+			(uuid "9f2a9ad2-cec0-49e7-b579-8cce7ec6bc06")
+		)
+		(pin "2"
+			(uuid "189d4f73-803e-445f-a1b6-52925fbe5e2f")
+		)
+		(pin "1"
+			(uuid "b6ea96da-6a91-4717-b805-3c7384d0833a")
+		)
+		(instances
+			(project "Buck-3V3-Converter"
+				(path "/418a8b1a-d5d2-44f9-95dc-d812b177ad7c"
+					(reference "U2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
-		(at 69.85 60.96 0)
+		(at 69.85 91.44 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1608,7 +1700,7 @@
 		(fields_autoplaced yes)
 		(uuid "446606a0-0f2a-4fe1-8111-879597e24bd9")
 		(property "Reference" "C5"
-			(at 73.66 59.6899 0)
+			(at 73.66 90.1699 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1619,7 +1711,7 @@
 			)
 		)
 		(property "Value" "C"
-			(at 73.66 62.2299 0)
+			(at 73.66 92.7099 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1629,8 +1721,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
-			(at 70.8152 64.77 0)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 70.8152 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1641,7 +1733,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 69.85 60.96 0)
+			(at 69.85 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1652,7 +1744,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 69.85 60.96 0)
+			(at 69.85 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1679,7 +1771,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 41.91 60.96 0)
+		(at 41.91 91.44 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1690,7 +1782,7 @@
 		(fields_autoplaced yes)
 		(uuid "70050a2b-0d62-4c12-bc6b-1f5aa99eaa07")
 		(property "Reference" "C2"
-			(at 45.72 59.6899 0)
+			(at 45.72 90.1699 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1701,7 +1793,7 @@
 			)
 		)
 		(property "Value" "C"
-			(at 45.72 62.2299 0)
+			(at 45.72 92.7099 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1711,8 +1803,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
-			(at 42.8752 64.77 0)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 42.8752 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1723,7 +1815,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 41.91 60.96 0)
+			(at 41.91 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1734,7 +1826,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 41.91 60.96 0)
+			(at 41.91 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1760,100 +1852,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Regulator_Switching:AP63200WU")
-		(at 46.99 38.1 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "76d49a57-8213-4f76-ab92-e8d8165e3b08")
-		(property "Reference" "U1"
-			(at 46.99 27.94 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "AP63200WU"
-			(at 46.99 30.48 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Package_TO_SOT_SMD:TSOT-23-6"
-			(at 46.99 60.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.diodes.com/assets/Datasheets/AP63200-AP63201-AP63203-AP63205.pdf"
-			(at 46.99 38.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "2A, 500kHz Buck DC/DC Converter, adjustable output voltage, TSOT-23-6"
-			(at 46.99 38.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "5"
-			(uuid "c8607c6d-ec86-4adf-b7e8-57a1b7d35666")
-		)
-		(pin "2"
-			(uuid "55ad46a1-17c5-4a1a-a44b-e7d4e3729da6")
-		)
-		(pin "3"
-			(uuid "a5bb1988-cab5-444e-93d0-06d3df8fe134")
-		)
-		(pin "6"
-			(uuid "52c7ac51-78f6-4292-a2e0-295ea81fcb6e")
-		)
-		(pin "4"
-			(uuid "d0733c50-98cb-4680-92a6-3bde89857bc4")
-		)
-		(pin "1"
-			(uuid "95e24e78-d228-482d-8da5-dc74e9aad32a")
-		)
-		(instances
-			(project "Buck-3V3-Converter"
-				(path "/418a8b1a-d5d2-44f9-95dc-d812b177ad7c"
-					(reference "U1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:C")
-		(at 31.75 60.96 0)
+		(at 31.75 91.44 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1864,7 +1864,7 @@
 		(fields_autoplaced yes)
 		(uuid "92d57b3d-b56f-40a9-8255-66a3931938bd")
 		(property "Reference" "C1"
-			(at 35.56 59.6899 0)
+			(at 35.56 90.1699 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1875,7 +1875,7 @@
 			)
 		)
 		(property "Value" "C"
-			(at 35.56 62.2299 0)
+			(at 35.56 92.7099 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1885,8 +1885,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
-			(at 32.7152 64.77 0)
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
+			(at 32.7152 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1897,7 +1897,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 31.75 60.96 0)
+			(at 31.75 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1908,7 +1908,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 31.75 60.96 0)
+			(at 31.75 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1935,7 +1935,7 @@
 	)
 	(symbol
 		(lib_id "Device:D")
-		(at 77.47 48.26 0)
+		(at 77.47 78.74 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1946,7 +1946,7 @@
 		(fields_autoplaced yes)
 		(uuid "b2973bce-6c8f-4b77-9bc0-3f8f05bd7ec4")
 		(property "Reference" "D2"
-			(at 77.47 41.91 0)
+			(at 77.47 72.39 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1956,7 +1956,7 @@
 			)
 		)
 		(property "Value" "D"
-			(at 77.47 44.45 0)
+			(at 77.47 74.93 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1965,8 +1965,8 @@
 				)
 			)
 		)
-		(property "Footprint" ""
-			(at 77.47 48.26 0)
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
+			(at 77.47 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1977,7 +1977,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 77.47 48.26 0)
+			(at 77.47 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1988,7 +1988,7 @@
 			)
 		)
 		(property "Description" "Diode"
-			(at 77.47 48.26 0)
+			(at 77.47 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1999,7 +1999,7 @@
 			)
 		)
 		(property "Sim.Device" "D"
-			(at 77.47 48.26 0)
+			(at 77.47 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2010,7 +2010,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 77.47 48.26 0)
+			(at 77.47 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2037,7 +2037,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 80.01 60.96 0)
+		(at 80.01 91.44 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2048,7 +2048,7 @@
 		(fields_autoplaced yes)
 		(uuid "bcba1ab6-d2ff-48bf-98e1-bb043c834c3b")
 		(property "Reference" "C6"
-			(at 83.82 59.6899 0)
+			(at 83.82 90.1699 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2059,7 +2059,7 @@
 			)
 		)
 		(property "Value" "C"
-			(at 83.82 62.2299 0)
+			(at 83.82 92.7099 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2069,8 +2069,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
-			(at 80.9752 64.77 0)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 80.9752 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2081,7 +2081,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 80.01 60.96 0)
+			(at 80.01 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2092,7 +2092,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 80.01 60.96 0)
+			(at 80.01 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2119,7 +2119,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 60.96 60.96 0)
+		(at 60.96 91.44 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2130,7 +2130,7 @@
 		(fields_autoplaced yes)
 		(uuid "e62cc6fc-ce18-4e89-af28-8a82bbf017ff")
 		(property "Reference" "C4"
-			(at 64.77 59.6899 0)
+			(at 64.77 90.1699 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2141,7 +2141,7 @@
 			)
 		)
 		(property "Value" "C"
-			(at 64.77 62.2299 0)
+			(at 64.77 92.7099 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2151,8 +2151,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
-			(at 61.9252 64.77 0)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 61.9252 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2163,7 +2163,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 60.96 60.96 0)
+			(at 60.96 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2174,7 +2174,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 60.96 60.96 0)
+			(at 60.96 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2201,7 +2201,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 50.8 60.96 0)
+		(at 50.8 91.44 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2212,7 +2212,7 @@
 		(fields_autoplaced yes)
 		(uuid "f1a7612b-0d55-42ae-807e-607e62c7bd18")
 		(property "Reference" "C3"
-			(at 54.61 59.6899 0)
+			(at 54.61 90.1699 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2223,7 +2223,7 @@
 			)
 		)
 		(property "Value" "C"
-			(at 54.61 62.2299 0)
+			(at 54.61 92.7099 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2233,8 +2233,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
-			(at 51.7652 64.77 0)
+		(property "Footprint" "Capacitor_SMD:CP_Elec_6.3x7.7"
+			(at 51.7652 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2245,7 +2245,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 50.8 60.96 0)
+			(at 50.8 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2256,7 +2256,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 50.8 60.96 0)
+			(at 50.8 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2283,7 +2283,7 @@
 	)
 	(symbol
 		(lib_id "Device:D")
-		(at 66.04 48.26 0)
+		(at 66.04 78.74 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2294,7 +2294,7 @@
 		(fields_autoplaced yes)
 		(uuid "f2817e06-cb7d-4415-95bb-cb3231d44cd1")
 		(property "Reference" "D1"
-			(at 66.04 41.91 0)
+			(at 66.04 72.39 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2304,7 +2304,7 @@
 			)
 		)
 		(property "Value" "D"
-			(at 66.04 44.45 0)
+			(at 66.04 74.93 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2313,8 +2313,8 @@
 				)
 			)
 		)
-		(property "Footprint" ""
-			(at 66.04 48.26 0)
+		(property "Footprint" "Diode_SMD:D_SMC"
+			(at 66.04 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2325,7 +2325,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 66.04 48.26 0)
+			(at 66.04 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2336,7 +2336,7 @@
 			)
 		)
 		(property "Description" "Diode"
-			(at 66.04 48.26 0)
+			(at 66.04 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2347,7 +2347,7 @@
 			)
 		)
 		(property "Sim.Device" "D"
-			(at 66.04 48.26 0)
+			(at 66.04 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2358,7 +2358,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 66.04 48.26 0)
+			(at 66.04 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2384,7 +2384,7 @@
 		)
 	)
 	(sheet
-		(at 69.85 19.05)
+		(at 96.52 2.54)
 		(size 12.7 3.81)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -2400,7 +2400,7 @@
 		)
 		(uuid "54da4aff-ffb7-4c78-9de1-ed9a28fb5da0")
 		(property "Sheetname" "Untitled Sheet"
-			(at 69.85 18.3384 0)
+			(at 96.52 1.8284 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2411,7 +2411,7 @@
 			)
 		)
 		(property "Sheetfile" "untitled.kicad_sch"
-			(at 69.85 23.4446 0)
+			(at 96.52 6.9346 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
