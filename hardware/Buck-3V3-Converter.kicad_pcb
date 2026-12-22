@@ -3400,7 +3400,7 @@
 	(segment
 		(start 67.5 38.95)
 		(end 67.5 38)
-		(width 0.2)
+		(width 0.5)
 		(layer "F.Cu")
 		(net "/VIN")
 		(uuid "e7834dd7-0f53-413b-8a73-d20c7ddf422c")
