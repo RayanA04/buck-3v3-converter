@@ -535,7 +535,7 @@
     "netclass_patterns": [
       {
         "netclass": "Power",
-        "pattern": "VIN"
+        "pattern": "/VIN"
       },
       {
         "netclass": "Power",
@@ -543,11 +543,15 @@
       },
       {
         "netclass": "Power",
-        "pattern": "+3v3"
+        "pattern": "+3V3"
       },
       {
         "netclass": "Power",
         "pattern": "*SW*"
+      },
+      {
+        "netclass": "Default",
+        "pattern": ""
       }
     ]
   },
