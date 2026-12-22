@@ -2,6 +2,8 @@
 
 A small 2-layer board that turns 5 to 24 V into 3.3 V at up to 2 A, built around the Diodes AP63203 synchronous buck regulator. It works as a standalone power module and as the power stage reference for my STM32F405 flight controller.
 
+**Board page (3D model, schematic, layers):** https://rayana04.github.io/Website/pcbs/board.html?id=buck-3v3-converter
+
 ![Top render](docs/images/render-top.png)
 
 ## Spec
